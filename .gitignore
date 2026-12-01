@@ -1,0 +1,10 @@
+# Reference images (other people's artwork, used only for inspiration; not part of the game)
+fantasy-game-map-featuring-green-forest-path-castle-towers-*.webp
+map-3541045_1280.jpg
+medieval_map_by_nemo_li_*.jpg
+pngtree-*.webp
+
+# System and tool files
+.DS_Store
+node_modules/
+.claude/settings.local.json

@@ -1,0 +1,10 @@
+{
+  "name": "troll-lands",
+  "private": true,
+  "type": "module",
+  "description": "The Troll Lands: a browser game about responding to trolling. No dependencies.",
+  "scripts": {
+    "test": "node tests/scoring.test.js",
+    "start": "npx serve ."
+  }
+}

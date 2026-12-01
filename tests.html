@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troll Lands Tests</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #1d2b53; color: #fff1e8; padding: 16px; }
+    li { margin: 4px 0; }
+    .ok { color: #00e436; }
+    .fail { color: #ff77a8; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Scoring tests</h1>
+  <p id="summary">Running...</p>
+  <ul id="list"></ul>
+  <script type="module">
+    import { runTests } from "./tests/cases.js";
+    const results = runTests();
+    const list = document.getElementById("list");
+    for (const r of results) {
+      const li = document.createElement("li");
+      li.className = r.pass ? "ok" : "fail";
+      li.textContent = (r.pass ? "✓ " : "✗ ") + r.name + (r.pass ? "" : " — " + r.detail);
+      list.append(li);
+    }
+    const failed = results.filter(r => !r.pass).length;
+    document.getElementById("summary").textContent =
+      `${results.length - failed} of ${results.length} passed` + (failed ? "" : " 🎉");
+  </script>
+</body>
+</html>
