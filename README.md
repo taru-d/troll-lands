@@ -12,5 +12,4 @@ Built by Tarunya Dharmarajan, with assistance from Claude Code.
 
 - `data/`: all the wording (story, challenges, tools, character drawings). Edit these to change text.
 - `js/`: game logic, screens and drawing code.
-- `TrollLandsGame.md`: the project guide.
 - `CREDITS.md`: every asset used, with its source and license.

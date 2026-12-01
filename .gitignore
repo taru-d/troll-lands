@@ -8,3 +8,6 @@ pngtree-*.webp
 .DS_Store
 node_modules/
 .claude/settings.local.json
+
+# The project guide stays local (not uploaded)
+TrollLandsGame.md
